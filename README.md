@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ProxyAyush/lumyxo/main/lumyxo-banner.png" alt="Lumyxo Banner" width="300"/>
+  <img src="https://github.com/ProxyAyush/lumyxo/blob/main/splash_bg.png" alt="Lumyxo Banner" width="300"/>
 </p>
 
 <h1 align="center">LUMYXO - Where Zen Meets Neon</h1>
