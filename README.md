@@ -1,200 +1,65 @@
-<p align="center">
-  <img src="https://github.com/ProxyAyush/lumyxo/blob/main/splash_bg.png" alt="Lumyxo Banner" width="300"/>
-</p>
+# LUMYXO
 
-<h1 align="center">LUMYXO - Where Zen Meets Neon</h1>
+**A liquid-glass puzzle transmission from inside a black hole.**
 
-<p align="center">
-  <strong>Zen block puzzle meets anime aesthetics. Flow, focus, and illuminate the grid.</strong>
-</p>
+The colony Nira-7 is running out of water. Its last Gaganyatri returns from an ice-retrieval mission with the cargo that could keep the colony alive, but the ship is caught in the gravitational field of Kaal-1.
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.ayushyadav.lumixo">
-    <img src="https://img.shields.io/badge/Download-Play%20Store-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store"/>
-  </a>
-  <img src="https://img.shields.io/badge/Version-1.0.0-E15C23?style=for-the-badge" alt="Version"/>
-  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform"/>
-  <img src="https://img.shields.io/badge/Min%20SDK-25-2C45FF?style=for-the-badge" alt="Min SDK"/>
-</p>
+Then the black hole answers.
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.ayushyadav.lumixo">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" width="200"/>
-  </a>
-</p>
+Gamma bursts strike the hull in deliberate sequences. The onboard AI, LUMYXO, decodes one instruction:
 
----
+> PATTERN IS THRUST. CLEAR THE FIELD. FIND THE WAY HOME.
 
-> **Note:** The source code for Lumyxo is private. For business inquiries, collaborations, or more information about the project, please contact the developer at **ayushiamazon1@gmail.com**
+Every puzzle is a piece of spacetime navigation. Every clear stabilizes an escape vector. Every run maps another possible road through the dark.
 
----
+## Transmission Zero
 
-Enter a world recovering from **The Static**—a digital apocalypse that consumed reality. You are the Architect, wielding Lumyxo Prisms to restore order, one glowing block at a time.
+1. **The Thirst** - Nira-7 has only hours of water reserve left.
+2. **The Retrieval** - the Gaganyatri secures ice beyond the colony's safe routes.
+3. **The Capture** - Kaal-1 bends the return path into an event horizon.
+4. **The Signal** - gamma bursts resolve into a living geometric language.
+5. **The Game** - the player shapes liquid blocks to turn that language into motion.
+6. **The Way Home** - future wormholes open into short downloadable missions across the universe.
 
----
+This is the current story seed. Names, locations, and chapters will expand as the campaign grows.
 
-## The Flow State Experience
+## The Experience
 
-Lumyxo isn't just a puzzle game—it's a rhythm. Every block placement creates ripples of light. Every line cleared releases a wave of satisfaction. Every combo builds toward a perfect moment of digital harmony.
+- Connected blocks coalesce into one refractive liquid mass.
+- The board is the ship's forward observation glass, bent by Kaal-1.
+- Clears, artifacts, sound, and haptics answer the player's touch.
+- Music and the living cosmic background persist across every screen.
+- A short first-run transmission teaches placement, clears, Flux, and artifacts.
+- Profiles and sign-in remain optional after the first run.
 
-**Place vibrant prism blocks on the grid. Clear lines. Create combos. Enter the flow.**
+## Public Repository
 
----
+This repository contains public-facing material only:
 
-## Neon Zen Aesthetics
+- privacy policy and terms
+- release notes and downloadable resource packs
+- future wormhole mission and mini-game packages
+- the resource manifest read by the Android app
 
-Inspired by anime masters like Makoto Shinkai, Lumyxo blends:
+The Android source code remains in a private repository.
 
-- **Liquid glass visuals** that shimmer and glow
-- **Deep void backgrounds** with piercing neon colors
-- **Smooth, rhythmic animations** that feel alive
-- **Crystalline blocks** that pulse with energy
-- **Particle effects** that dance across your screen
+## Resource Delivery
 
-Every frame is a work of art. Every move is poetry in motion.
+The app always includes a small offline fallback: four music tracks and four backgrounds. Optional media is downloaded in the background from GitHub Releases. Android pauses the transfer without connectivity and resumes it when a network returns. Downloads are verified with SHA-256 before activation.
 
----
+The current resource-pack.json is the machine-readable source of truth. The resources-base-v1-test release is a pre-release test pack and is not a production asset-license declaration.
 
-## Core Gameplay
+Future mini-games will use separate versioned releases. They will download only when their wormhole becomes reachable, not during first launch.
 
-| Feature | Description |
-|---------|-------------|
-| Classic block puzzle mechanics | Perfected for flow |
-| 8x8 grid | Strategic depth |
-| No time pressure | Play at your own pace |
-| Endless mode | Pure zen focus |
-| Weekly & All Time Leaderboards | Compete globally |
+## Play And Legal
 
----
-
-## Game Modes
-
-### Chill Mode
-Relax. Breathe. There's no rush. Take your time to find the perfect placement. Let the lofi beats guide you into a meditative state.
-
-### Story Mode
-Follow **Aria**, the Digital Architect, as she rebuilds civilization from The Static. Unlock new chapters, discover the lore, and witness the transformation from noise to harmony.
-
----
-
-## Tactical Powerups
-
-Master 6 game-changing abilities:
-
-| Power-Up | Effect |
-|----------|--------|
-| **Nuke Strike** | Clear 5x5 areas with explosive force |
-| **Orbital Beam** | Laser through entire columns |
-| **Plasma Slash** | Sweep across rows |
-| **Resupply** | Shuffle blocks for new opportunities |
-| **Sniper Shot** | Precision removal of single blocks |
-| **Chrono Freeze** | Undo your last move, bend time |
-
----
-
-## Audio Atmosphere
-
-- **74 unique lofi/chillhop tracks**
-- Seamless transitions between songs
-- ASMR-quality sound effects
-- Every tap, placement, and clear feels satisfying
-- *Headphones recommended for full immersion*
-
----
-
-## Earn Kilowatts (KW)
-
-Your in-game currency represents the energy you restore:
-
-- Clear lines to generate KW
-- Complete challenges for bonus rewards
-- Use KW to unlock powerups and upgrades
-- VIP members earn 2-3x KW multipliers
-
----
-
-## VIP Benefits
-
-| Plan | Price | Benefits |
-|------|-------|----------|
-| **Weekly VIP** | $1.79/week | No ads, 50 KW daily, 2x rewards |
-| **Monthly VIP** | $4.49/month | No ads, 100 KW daily, 3x rewards |
-
----
-
-## Compete & Connect
-
-- Global leaderboards
-- Daily high score challenges
-- Compare scores with friends
-- Climb the ranks:
-Link → Node → Grid → Nexus → Sanctuary → Utopia
----
-
-## Why Lumyxo?
-
-- No timers, no stress—just flow
-- Stunning visuals that rival premium games
-- Perfect for short sessions or long meditation
-- Fair monetization—never pay-to-win
-- Works offline (except leaderboards)
-- Small download size, big experience
-
----
-
-## Perfect For
-
-- Puzzle game enthusiasts
-- Meditation and mindfulness seekers
-- Anime aesthetic lovers
-- Lofi music fans
-- Anyone who needs to unwind
-- Strategic thinkers
-- Collectors who love progression systems
-
----
-
-## The Philosophy
-
-In a world of chaos and noise, Lumyxo offers something rare: **clarity**. Each session is a journey from static to signal, from disorder to harmony, from stress to flow.
-
-The grid is your canvas. The blocks are your brush. The result? **A symphony of light.**
-
----
-
-## Download Now
-
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.ayushyadav.lumixo">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" width="250"/>
-  </a>
-</p>
-
-Join thousands of players restoring the digital world. Clear the static. Find your flow. Build your utopia.
-
-**Lumyxo awaits.**
-
----
-
-## Links
-
+- [Google Play](https://play.google.com/store/apps/details?id=com.ayushyadav.lumixo)
 - [Privacy Policy](https://proxyayush.github.io/lumyxo/)
 - [Terms of Service](https://proxyayush.github.io/lumyxo/terms.html)
-
----
+- [Resource Manifest](https://raw.githubusercontent.com/ProxyAyush/lumyxo/main/resource-pack.json)
 
 ## Contact
 
-For business inquiries, collaborations, or questions about Lumyxo:
+Business, licensing, and collaboration: **ayushiamazon1@gmail.com**
 
-**Email:** ayushiamazon1@gmail.com
-
----
-
-<p align="center">
-  Made with love by <strong>Dr. Ayush Yadav</strong>
-</p>
-
-<p align="center">
-  2026 Lumyxo Games. All rights reserved.
-</p>
+Lumyxo is developed by Dr. Ayush Yadav. Copyright 2026. All rights reserved.

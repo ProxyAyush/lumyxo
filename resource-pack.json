@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "base",
+  "version": 1,
+  "status": "test",
+  "minAppVersion": 6,
+  "url": "https://github.com/ProxyAyush/lumyxo/releases/download/resources-base-v1-test/lumyxo-base-v1.zip",
+  "sha256": "b0ca6e1b39e1f2995d6d5b2093b46c1c69b10a18eab7377f9c44c1c5c661ef90",
+  "bytes": 115737514,
+  "contents": {
+    "music": 24,
+    "backgrounds": 2
+  }
+}
